@@ -118,7 +118,8 @@ Calcul natif bloque
 
 
 
-![Uploading WhatsApp Image 2026-04-07 at 17.35.00 (1).jpeg…]()
+![WhatsApp Image 2026-04-07 at 17 35 00 (1)](https://github.com/user-attachments/assets/9df46424-49b4-4782-b18e-0c4772591496)
+
 
 
 ---
